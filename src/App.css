@@ -1,0 +1,125 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Main Wrapper */
+.head {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #5ee7df 0%, #b490ca 100%);
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Input Area */
+.main {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 30px;
+  transition: 0.3s;
+}
+
+.main:hover {
+  transform: translateY(-3px);
+}
+
+/* Textarea */
+textarea {
+  width: 260px;
+  height: 100px;
+  padding: 12px;
+  font-size: 15px;
+  background: #fafafa;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  outline: none;
+  resize: none;
+  transition: 0.2s;
+}
+
+textarea:focus {
+  border-color: #7d2ae8;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(125, 42, 232, 0.3);
+}
+
+/* Color Picker */
+input[type="color"] {
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+/* Button Styling */
+button {
+  padding: 12px 24px;
+  background: #7d2ae8;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #5e1bbd;
+  transform: scale(0.97);
+}
+
+/* Notes Container */
+.addbox {
+  display: grid;
+  width: 90%;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 18px;
+  padding-bottom: 20px;
+}
+
+/* Single Note Box */
+.newcratebox {
+  padding: 15px;
+  border-radius: 12px;
+  min-height: 120px;
+  font-size: 15px;
+  color: #222;
+  position: relative;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+  word-wrap: break-word;
+  transition: 0.2s ease;
+}
+
+.newcratebox:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Delete Button */
+.newcratebox svg {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #e63946;
+  transition: 0.2s;
+}
+
+.newcratebox svg:hover {
+  color: #b71c1c;
+  transform: scale(1.2);
+}
